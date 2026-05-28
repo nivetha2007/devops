@@ -12,6 +12,6 @@ def about():
 
 @app.route("/contact")
 def contact():
-    return "Contact Page"
+    return "DevOps Learning"
 
 app.run()
